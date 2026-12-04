@@ -18,7 +18,7 @@
         Outside of work, I enjoy exploring new technologies, building personal
         projects, and drinking a good cup of coffee.
       </p>
-      <h2>Meus Certificados</h2>
+      <h2 align="center">Meus Certificados</h2>
       <p align="center">
         <img
           src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
