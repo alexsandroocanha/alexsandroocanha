@@ -3,23 +3,23 @@
 <text x="20" y="30" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#58a6ff">Top Languages (GitHub + GitLab)</text>
 <defs><clipPath id="bar"><rect x="20" y="48" width="360" height="8" rx="4"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="20.000" y="48" width="136.340" height="8" fill="#844FBA"/>
-<rect x="156.340" y="48" width="105.396" height="8" fill="#00ADD8"/>
-<rect x="261.736" y="48" width="57.356" height="8" fill="#3572A5"/>
-<rect x="319.093" y="48" width="30.750" height="8" fill="#89e051"/>
-<rect x="349.843" y="48" width="27.780" height="8" fill="#e34c26"/>
-<rect x="377.623" y="48" width="2.377" height="8" fill="#384d54"/>
+<rect x="20.000" y="48" width="127.938" height="8" fill="#844FBA"/>
+<rect x="147.938" y="48" width="98.901" height="8" fill="#00ADD8"/>
+<rect x="246.839" y="48" width="53.822" height="8" fill="#3572A5"/>
+<rect x="300.661" y="48" width="28.855" height="8" fill="#89e051"/>
+<rect x="329.516" y="48" width="26.068" height="8" fill="#e34c26"/>
+<rect x="355.584" y="48" width="24.416" height="8" fill="#178600"/>
 </g>
 <circle cx="25" cy="86" r="5" fill="#844FBA"/>
-<text x="36" y="90" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">HCL <tspan fill="#8b949e">37.9%</tspan></text>
+<text x="36" y="90" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">HCL <tspan fill="#8b949e">35.5%</tspan></text>
 <circle cx="25" cy="110" r="5" fill="#00ADD8"/>
-<text x="36" y="114" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Go <tspan fill="#8b949e">29.3%</tspan></text>
+<text x="36" y="114" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Go <tspan fill="#8b949e">27.5%</tspan></text>
 <circle cx="25" cy="134" r="5" fill="#3572A5"/>
-<text x="36" y="138" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">15.9%</tspan></text>
+<text x="36" y="138" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">15.0%</tspan></text>
 <circle cx="205" cy="86" r="5" fill="#89e051"/>
-<text x="216" y="90" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Shell <tspan fill="#8b949e">8.5%</tspan></text>
+<text x="216" y="90" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Shell <tspan fill="#8b949e">8.0%</tspan></text>
 <circle cx="205" cy="110" r="5" fill="#e34c26"/>
-<text x="216" y="114" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">7.7%</tspan></text>
-<circle cx="205" cy="134" r="5" fill="#384d54"/>
-<text x="216" y="138" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">Dockerfile <tspan fill="#8b949e">0.7%</tspan></text>
+<text x="216" y="114" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">7.2%</tspan></text>
+<circle cx="205" cy="134" r="5" fill="#178600"/>
+<text x="216" y="138" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#c9d1d9">C# <tspan fill="#8b949e">6.8%</tspan></text>
 </svg>
